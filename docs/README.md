@@ -1,10 +1,10 @@
 ## What's new in .NET Core
 | Version  | Support Policy | Support Ended Date |
 | -------- | -------------- | ------------------ |
-| [.NET 11](https://docs.microsoft.com/en-us/dotnet/core/whats-new/dotnet-11/overview) | STS |  |
+| [.NET 11](https://docs.microsoft.com/en-us/dotnet/core/whats-new/dotnet-11/overview) | STS |  November 14, 2028 |
 | [.NET 10](https://docs.microsoft.com/en-us/dotnet/core/whats-new/dotnet-10/overview) | LTS | November 14, 2028 |
-| [.NET 9](https://docs.microsoft.com/en-us/dotnet/core/whats-new/dotnet-9/overview) | STS | November 10, 2026 |
-| [.NET 8](https://docs.microsoft.com/en-us/dotnet/core/whats-new/dotnet-8) | LTS | November 10, 2026 |
+| [.NET 9](https://docs.microsoft.com/en-us/dotnet/core/whats-new/dotnet-9/overview) | STS | ~~November 10, 2026~~ |
+| [.NET 8](https://docs.microsoft.com/en-us/dotnet/core/whats-new/dotnet-8) | LTS | ~~November 10, 2026~~ |
 | [.NET 7](https://docs.microsoft.com/en-us/dotnet/core/whats-new/dotnet-7) | EOL | ~~May 14, 2024~~ |
 | [.NET 6](https://docs.microsoft.com/en-us/dotnet/core/whats-new/dotnet-6) | EOL | ~~November 08, 2024~~ |
 | [.NET 5](https://docs.microsoft.com/en-us/dotnet/core/whats-new/dotnet-5) | EOL | ~~May 08, 2022~~ |
