@@ -1,0 +1,12 @@
+{
+  "solution": {
+    "path": "WhatsNewInNet11.slnx",
+    "projects": [
+      "MinimalApiAsyncValidation\\MinimalApiAsyncValidation.csproj",
+      "BlazorWebAssemblyConfiguration\\BlazorWebAssemblyConfiguration.csproj",
+      "BlazorWebAssemblyHostedService\\BlazorWebAssemblyHostedService.csproj",
+      "OpenApi32\\OpenApi32.csproj",
+      "MinimalApiUnionTypes\\MinimalApiUnionTypes.csproj"
+    ]
+  }
+}

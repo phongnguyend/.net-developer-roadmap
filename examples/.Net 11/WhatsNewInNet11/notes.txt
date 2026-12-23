@@ -1,0 +1,5 @@
+dotnet run --file App.cs -e DOCK=B
+
+dotnet sln WhatsNewInAspNetCore11.slnf list
+
+dotnet build WhatsNewInAspNetCore11.slnf

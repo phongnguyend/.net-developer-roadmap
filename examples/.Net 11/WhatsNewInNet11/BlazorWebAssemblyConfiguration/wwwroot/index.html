@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <base href="/" />
+    <title>Dock configuration | Blazor WebAssembly</title>
+    <style>
+        body { margin: 0; color: #24213b; background: #f8f7fc; font: 1.2rem/1.5 system-ui; }
+        main { margin: 12vh auto; max-width: 32rem; padding: 2rem; }
+        p:first-child { color: #6044ab; font-weight: 700; }
+        h1 { margin: 0; font-size: 2.5rem; }
+        nav { display: flex; gap: 1.5rem; }
+        a { color: #513699; }
+    </style>
+    <script type="importmap"></script>
+</head>
+<body>
+    <div id="app">Loading dock configuration…</div>
+    <script src="_framework/blazor.webassembly#[.{fingerprint}].js" autostart="false"></script>
+    <script>
+        // Set a public variable in the browser runtime before Blazor builds IConfiguration.
+        const dock = new URLSearchParams(location.search).get("dock");
+        Blazor.start({
+            configureRuntime(runtime) {
+                if (dock === "A" || dock === "B") {
+                    runtime.withEnvironmentVariable("SCAN_DOCK", dock);
+                }
+            }
+        });
+    </script>
+</body>
+</html>

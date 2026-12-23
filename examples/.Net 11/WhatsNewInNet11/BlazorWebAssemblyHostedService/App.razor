@@ -1,0 +1,17 @@
+@implements IDisposable
+@inject ParcelFeed Feed
+
+<main>
+    <p>Dock A</p>
+    <h1>Parcel scans</h1>
+    <output aria-live="polite">@Feed.Count</output>
+    <p>A hosted service simulates a scan every three seconds in this browser tab.</p>
+</main>
+
+@code {
+    protected override void OnInitialized() => Feed.Changed += Refresh;
+
+    private void Refresh() => _ = InvokeAsync(StateHasChanged);
+
+    public void Dispose() => Feed.Changed -= Refresh;
+}

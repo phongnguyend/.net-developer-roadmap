@@ -1,0 +1,13 @@
+﻿dotnet run --project RuntimeAsync -c Classic
+
+Tracking.PrintLiveStack
+<ReadLastScanAsync>d__1.MoveNext
+AsyncMethodBuilderCore.Start
+Tracking.ReadLastScanAsync
+<TrackParcelAsync>d__0.MoveNext
+ExecutionContext.RunFromThreadPoolDispatchLoop
+AsyncStateMachineBox`1.MoveNext
+ThreadPoolWorkQueue.Dispatch
+WorkerThread.WorkerDoWork
+WorkerThread.WorkerThreadStart
+Thread.StartCallback

@@ -1,0 +1,11 @@
+﻿POST http://localhost:5111/labels
+Content-Type: application/json
+
+42
+
+###
+
+POST http://localhost:5111/labels
+Content-Type: application/json
+
+"BX-42"

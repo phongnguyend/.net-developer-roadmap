@@ -1,0 +1,17 @@
+﻿@inject Microsoft.Extensions.Configuration.IConfiguration Configuration
+
+<main>
+    <p>Blazor WebAssembly configuration</p>
+    <h1>Dock @(Dock ?? "A")</h1>
+    <p><code>SCAN_DOCK</code> = <output>@(Dock ?? "unset")</output></p>
+    <p>When the variable is unset, the app uses dock A. Each link restarts the browser runtime with a different setting.</p>
+    <nav aria-label="Select a dock">
+        <a href="?dock=A" data-enhance-nav="false">Dock A</a>
+        <a href="?dock=B" data-enhance-nav="false">Dock B</a>
+        <a href="/" data-enhance-nav="false">Reset</a>
+    </nav>
+</main>
+
+@code {
+    private string? Dock => Configuration["SCAN_DOCK"];
+}

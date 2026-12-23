@@ -1,0 +1,18 @@
+﻿POST http://localhost:5111/dispatch
+Content-Type: application/json
+
+{"dock":"A"}
+
+###
+
+POST http://localhost:5111/dispatch
+Content-Type: application/json
+
+{"dock":"Z"}
+
+###
+
+POST http://localhost:5111/dispatch
+Content-Type: application/json
+
+{"dock":""}

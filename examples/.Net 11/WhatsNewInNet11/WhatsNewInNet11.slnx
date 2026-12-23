@@ -1,0 +1,51 @@
+<Solution>
+  <Folder Name="/1. New In .NET Runtime/">
+    <Project Path="RuntimeAsync/RuntimeAsync.csproj" />
+  </Folder>
+  <Folder Name="/2. New In Libraries/">
+    <Project Path="FullJoin/FullJoin.csproj" />
+    <Project Path="JsonLines/JsonLines.csproj" />
+    <Project Path="OptionsValidation/OptionsValidation.csproj" />
+    <Project Path="ProcessCapture/ProcessCapture.csproj" />
+    <Project Path="StringStream/StringStream.csproj" />
+  </Folder>
+  <Folder Name="/3. New In SDK &amp; Tooling/">
+    <File Path="WhatsNewInAspNetCore11.slnf" />
+    <File Path="App.cs" />
+    <File Path="notes.txt" />
+    <File Path="Parcel.cs" />
+  </Folder>
+  <Folder Name="/4. C# 15/">
+    <Project Path="ClosedHierarchy/ClosedHierarchy.csproj" />
+    <Project Path="ClosedHierarchySubTypes/ClosedHierarchySubTypes.csproj" Id="45b4670f-51a3-4e20-a3c8-eaf19c51c71d" />
+    <Project Path="CollectionArguments/CollectionArguments.csproj" />
+    <Project Path="LabeledLoops/LabeledLoops.csproj" />
+    <Project Path="UnionTypes/UnionTypes.csproj" />
+  </Folder>
+  <Folder Name="/5. ASP.NET Core 11/">
+    <Project Path="BlazorWebAssemblyConfiguration/BlazorWebAssemblyConfiguration.csproj" />
+    <Project Path="BlazorWebAssemblyHostedService/BlazorWebAssemblyHostedService.csproj" />
+    <Project Path="MinimalApiAsyncValidation/MinimalApiAsyncValidation.csproj" />
+    <Project Path="MinimalApiUnionTypes/MinimalApiUnionTypes.csproj" />
+    <Project Path="OpenApi32/OpenApi32.csproj" />
+  </Folder>
+  <Folder Name="/6. New In EF Core 11/">
+    <Project Path="ComplexIndexes/ComplexIndexes.csproj" />
+    <Project Path="ExcludeForeignKey/ExcludeForeignKey.csproj" />
+    <Project Path="Exists/Exists.csproj" />
+    <Project Path="FullJoinSql/FullJoinSql.csproj" />
+    <Project Path="Migrations/Migrations.csproj" Id="92ec2d8b-0c7d-474a-abbe-0c7039c05d22" />
+    <Project Path="MinByMaxBy/MinByMaxBy.csproj" />
+    <Project Path="VectorLoading/VectorLoading.csproj" />
+  </Folder>
+  <Folder Name="/6. New In EF Core 11/EfTools/">
+    <File Path="EfTools/Dispatch.cs" />
+    <File Path="EfTools/.config/dotnet-ef.json" />
+    <File Path="EfTools/.config/dotnet-tools.json" />
+  </Folder>
+  <Folder Name="/6. New In EF Core 11/EfTools/Migrations/">
+    <File Path="EfTools/Migrations/20261220154148_CreateDispatch.cs" />
+    <File Path="EfTools/Migrations/20261220154148_CreateDispatch.Designer.cs" />
+    <File Path="EfTools/Migrations/DispatchContextModelSnapshot.cs" />
+  </Folder>
+</Solution>
